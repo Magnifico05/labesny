@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Labesny</title>
+<meta name="description" content="Outfits from the clothes you own, matched to the weather.">
+<meta name="theme-color" content="#d3d9d6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#today">Labesny</a>
+  <nav aria-label="Main">
+    <a href="#today">Today</a>
+    <a href="#mix">Quick mix</a>
+    <a href="#wardrobe">Wardrobe</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="toast" role="status"></div>
+<dialog id="editor" aria-labelledby="editor-title"></dialog>
+<input type="file" id="photo-input" accept="image/*" hidden>
+<input type="file" id="backup-input" accept="application/json,.json" hidden>
+<script type="module" src="src/app.js"></script>
+<noscript>Labesny needs JavaScript turned on.</noscript>
+</body>
+</html>
